@@ -1,119 +1,145 @@
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--              MOHAMMAD SHEIKHI / DIGITAL PROFILE            -->
-<!-- ═══════════════════════════════════════════════════════════ -->
+<!--
+  MOHAMMAD SHEIKHI — DIGITAL DEVELOPER PROFILE
+  Design: Pixel Interface / Cyber Terminal / Developer Dashboard
+  Palette: #0D1117 · #161B22 · #30363D · #58A6FF · #A78BFA
+
+  Replace the social media placeholders with your real accounts.
+  External widgets are hosted services and may occasionally be unavailable.
+  GitHub does not support custom JavaScript or CSS in README files.
+  The graphics use SVG, GIF, native Markdown and supported HTML.
+  This version avoids references to nonexistent personal repository assets.
+-->
+
+<!-- ╔══════════════════════════════════════════════════════╗ -->
+<!--                       HERO INTERFACE                     -->
+<!-- ╚══════════════════════════════════════════════════════╝ -->
 
 <div align="center">
 
-<!-- DIGITAL PIXEL HEADER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:0D1117,50:161B22,100:172554&height=180&text=MOHAMMAD%20SHEIKHI&fontSize=40&fontColor=F0F6FC&fontAlignY=40&desc=SOFTWARE%20ENGINEER%20%2F%20AI%20DEVELOPER&descSize=15&descAlignY=66&animation=fadeIn" alt="Mohammad Sheikhi"/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:0D1117,30:172554,65:312E81,100:0D1117&text=MOHAMMAD%20SHEIKHI&fontSize=42&fontColor=F0F6FC&stroke=58A6FF&strokeWidth=1&fontAlignY=43&animation=twinkling&desc=SOFTWARE%20ENGINEER%20%2F%20AI%20DEVELOPER&descSize=15&descAlignY=65" />
+```
+ ░▒▓█▓▒░  ░░▒▒▓▓██  ██▓▓▒▒░░  ░▒▓█▓▒░
+ ▪ ▫ ▪ ▫ ▪   D I G I T A L   C O R E   ▪ ▫ ▪ ▫ ▪
+ ██ ▓▓ ▒▒ ░░ ▪ ▫ ▪ ▫ ▪ ░░ ▒▒ ▓▓ ██
+```
 
-<img width="100%" src="https://github-profiles-insights.vercel.app/api/contrib-3d?username=MohammadSheikhi1992&style=gitblock&animate=true" alt="Digital Pixel Grid"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&height=45&lines=%3E_+Initializing+Developer+Environment...;%3E_+Building+Intelligent+AI+Systems;%3E_+Engineering+Desktop+%26+Mobile+Apps;%3E_+Developing+Modern+Web+Experiences" alt="Digital Terminal"/>
+<a href="https://github.com/MohammadSheikhi1992">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&height=45&lines=%24+Initializing+developer.workspace;%24+Loading+artificial_intelligence;%24+Building+cross_platform_systems;%24+Engineering+the+digital+future" alt="Animated Developer Terminal"/>
+</a>
 
 <br/>
 
-<a href="https://quqnoos.ir">
-<img src="https://img.shields.io/badge/WEBSITE-0D1117?style=for-the-badge&logo=googlechrome&logoColor=58A6FF"/>
-</a>
-<a href="https://linkedin.com/in/YOUR_LINKEDIN">
-<img src="https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/>
-</a>
-<a href="https://t.me/YOUR_TELEGRAM">
-<img src="https://img.shields.io/badge/TELEGRAM-0D1117?style=for-the-badge&logo=telegram&logoColor=26A5E4"/>
-</a>
-<a href="https://instagram.com/YOUR_INSTAGRAM">
-<img src="https://img.shields.io/badge/INSTAGRAM-0D1117?style=for-the-badge&logo=instagram&logoColor=E4405F"/>
-</a>
-<a href="mailto:YOUR_EMAIL@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335"/>
-</a>
+<a href="https://quqnoos.ir"><img src="https://img.shields.io/badge/WEBSITE-161B22?style=for-the-badge&logo=googlechrome&logoColor=58A6FF" alt="Website"/></a>
+<a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LINKEDIN-161B22?style=for-the-badge&logo=linkedin&logoColor=58A6FF" alt="LinkedIn"/></a>
+<a href="https://t.me/YOUR_TELEGRAM"><img src="https://img.shields.io/badge/TELEGRAM-161B22?style=for-the-badge&logo=telegram&logoColor=38BDF8" alt="Telegram"/></a>
+<a href="https://instagram.com/YOUR_INSTAGRAM"><img src="https://img.shields.io/badge/INSTAGRAM-161B22?style=for-the-badge&logo=instagram&logoColor=E879F9" alt="Instagram"/></a>
+<a href="mailto:YOUR_EMAIL@gmail.com"><img src="https://img.shields.io/badge/EMAIL-161B22?style=for-the-badge&logo=gmail&logoColor=F78166" alt="Email"/></a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=MohammadSheikhi1992&label=VISITORS&color=2563EB&style=flat-square"/>
-<img src="https://img.shields.io/github/followers/MohammadSheikhi1992?label=FOLLOWERS&style=flat-square&color=8957E5&labelColor=0D1117"/>
-<img src="https://img.shields.io/github/stars/MohammadSheikhi1992?label=STARS&style=flat-square&color=58A6FF&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/SYSTEM-ONLINE-3FB950?style=flat-square&labelColor=161B22"/>
+<img src="https://img.shields.io/github/followers/MohammadSheikhi1992?style=flat-square&label=FOLLOWERS&color=58A6FF&labelColor=161B22"/>
+<img src="https://komarev.com/ghpvc/?username=MohammadSheikhi1992&style=flat-square&color=8957E5&label=VISITORS"/>
 
 </div>
 
-<!-- ═══════════════════ DEVELOPER TERMINAL ═══════════════════ -->
-
 <br/>
 
-<table width="100%">
+<!-- ╔══════════════════════════════════════════════════════╗ -->
+<!--                      MAIN WORKSPACE                      -->
+<!-- ╚══════════════════════════════════════════════════════╝ -->
+
+<table>
 <tr>
-<td width="60%" valign="middle">
+<td colspan="2">
 
-<img src="https://img.shields.io/badge/●-●%20●%20%20%20%20%20developer.terminal-0D1117?style=flat-square&labelColor=161B22&color=161B22"/>
+<img src="https://img.shields.io/badge/%E2%97%8F-F85149?style=flat-square"/>
+<img src="https://img.shields.io/badge/%E2%97%8F-D29922?style=flat-square"/>
+<img src="https://img.shields.io/badge/%E2%97%8F-3FB950?style=flat-square"/>
+&nbsp;
+<code>~/workspace/profile.ts</code>
 
-```ts
-// ~/developer/profile.ts
+</td>
+</tr>
+<tr>
+<td width="58%" valign="top">
 
-const engineer = {
+```typescript
+// Developer configuration
+
+const profile = {
   name: "Mohammad Sheikhi",
   role: "Senior Software Engineer",
-  specialty: "Artificial Intelligence",
+  specialty: "AI Development",
 
-  platforms: {
-    desktop: ["C#", "Electron"],
-    mobile:  ["Flutter", "React Native"],
-    web:     ["React", "Next.js"],
-    ai:      ["Python", "ML Models"]
+  build: {
+    desktop: true,
+    mobile: true,
+    web: true,
+    artificialIntelligence: true
   },
 
+  mindset: "Design. Code. Innovate.",
   website: "quqnoos.ir"
 };
 
-export default engineer;
+export default profile;
 ```
 
 </td>
-<td width="40%" align="center" valign="middle">
 
-<img width="290" src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" alt="Animated Coding Cat"/>
+<td width="42%" align="center" valign="middle">
+
+<img width="240" src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" alt="Animated Coding Cat"/>
 
 <br/>
 
-<img src="https://img.shields.io/badge/●%20DEVELOPER%20MODE-0D1117?style=flat-square&logoColor=3FB950"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=12&pause=800&color=3FB950&center=true&width=230&height=30&lines=Compiling+code...;Training+AI...;Debugging...;Build+successful!" alt="Build Status"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=12&duration=2000&pause=600&color=3FB950&center=true&width=250&height=30&lines=Compiling...;Training+AI+Models...;Building+Applications...;System+Ready." />
+<sub>CAT.EXE · WORKSPACE COMPANION</sub>
+
+</td>
+</tr>
+<tr>
+<td colspan="2">
+
+<sub>◉ UTF-8 &nbsp; │ &nbsp; TypeScript &nbsp; │ &nbsp; AI Workspace &nbsp; │ &nbsp; Linux / Windows &nbsp; │ &nbsp; <b>READY</b></sub>
 
 </td>
 </tr>
 </table>
 
-<!-- ═══════════════════ ENGINEERING MODULES ═══════════════════ -->
+<!-- ╔══════════════════════════════════════════════════════╗ -->
+<!--                      CORE MODULES                        -->
+<!-- ╚══════════════════════════════════════════════════════╝ -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0D1117,50:58A6FF,100:0D1117"/>
+### ◈ &nbsp; ENGINEERING MODULES
 
-### ◈ ENGINEERING MODULES
-
-<table width="100%">
+<table>
 <tr>
 
-<td width="25%" align="center" valign="middle">
+<td width="25%" align="center">
 
-<img width="64" src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Desktop%20computer/3D/desktop_computer_3d.png"/>
+<img width="76" src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Desktop%20computer/3D/desktop_computer_3d.png" alt="Desktop"/>
 
 <br/>
 
 **DESKTOP**
 
-<sub>Windows Engineering</sub>
+<sub>Windows Applications</sub>
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=cs,dotnet,electron&theme=dark"/>
+<img width="120" src="https://skillicons.dev/icons?i=cs,dotnet,electron&theme=dark"/>
 
 </td>
 
-<td width="25%" align="center" valign="middle">
+<td width="25%" align="center">
 
-<img width="64" src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Robot/3D/robot_3d.png"/>
+<img width="76" src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Robot/3D/robot_3d.png" alt="Robot"/>
 
 <br/>
 
@@ -123,13 +149,13 @@ export default engineer;
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow&theme=dark"/>
+<img width="120" src="https://skillicons.dev/icons?i=python,pytorch,tensorflow&theme=dark"/>
 
 </td>
 
-<td width="25%" align="center" valign="middle">
+<td width="25%" align="center">
 
-<img width="64" src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Mobile%20phone/3D/mobile_phone_3d.png"/>
+<img width="76" src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Mobile%20phone/3D/mobile_phone_3d.png" alt="Mobile"/>
 
 <br/>
 
@@ -139,23 +165,23 @@ export default engineer;
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=flutter,dart,kotlin&theme=dark"/>
+<img width="120" src="https://skillicons.dev/icons?i=flutter,dart,kotlin&theme=dark"/>
 
 </td>
 
-<td width="25%" align="center" valign="middle">
+<td width="25%" align="center">
 
-<img width="64" src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Globe%20with%20meridians/3D/globe_with_meridians_3d.png"/>
+<img width="76" src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Globe%20with%20meridians/3D/globe_with_meridians_3d.png" alt="Web"/>
 
 <br/>
 
 **WEB**
 
-<sub>Full-Stack Development</sub>
+<sub>Full-Stack Engineering</sub>
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark"/>
+<img width="120" src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark"/>
 
 </td>
 
@@ -164,27 +190,49 @@ export default engineer;
 
 </div>
 
-<!-- ═══════════════════ TECHNOLOGY MATRIX ═══════════════════ -->
+<!-- ╔══════════════════════════════════════════════════════╗ -->
+<!--                     TECHNOLOGY DOCK                      -->
+<!-- ╚══════════════════════════════════════════════════════╝ -->
 
 <div align="center">
 
 <br/>
 
-### ◈ TECHNOLOGY MATRIX
+### ◈ &nbsp; TECHNOLOGY DOCK
 
-<img src="https://img.shields.io/badge/01%20%2F%20LANGUAGES-161B22?style=flat-square&logo=codefactor&logoColor=58A6FF"/>
+<table>
+<tr>
+<td width="50%" align="center">
 
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=cs,python,dart,js,html,css,php,kotlin&theme=dark&perline=8"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/02%20%2F%20FRAMEWORKS-161B22?style=flat-square&logo=codefactor&logoColor=A78BFA"/>
+<sub><b>01 &nbsp; / &nbsp; LANGUAGES</b></sub>
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=dotnet,electron,flutter,react,nextjs,tailwind,wordpress&theme=dark&perline=8"/>
+<img src="https://skillicons.dev/icons?i=cs,python,dart,js,html,css,php,kotlin&theme=dark&perline=4" alt="Languages"/>
+
+<br/><br/>
+
+</td>
+<td width="50%" align="center">
+
+<sub><b>02 &nbsp; / &nbsp; FRAMEWORKS</b></sub>
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=dotnet,electron,flutter,react,nextjs,tailwind,wordpress&theme=dark&perline=4" alt="Frameworks"/>
+
+<br/><br/>
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+
+<sub><b>03 &nbsp; / &nbsp; DEVELOPMENT</b></sub>
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio&theme=dark&perline=4" alt="Development Tools"/>
 
 <br/><br/>
 
@@ -192,193 +240,291 @@ export default engineer;
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/03%20%2F%20ARTIFICIAL_INTELLIGENCE-161B22?style=flat-square&logo=openai&logoColor=3FB950"/>
+</td>
+<td width="50%" align="center">
+
+<sub><b>04 &nbsp; / &nbsp; CREATIVE TOOLS</b></sub>
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=figma,ps,ai,ae&theme=dark&perline=4" alt="Creative Tools"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/04%20%2F%20DESIGN_AND_TOOLS-161B22?style=flat-square&logo=figma&logoColor=F78166"/>
+<img src="https://img.shields.io/badge/UI%20%2F%20UX-161B22?style=flat-square&logo=figma&logoColor=A78BFA"/>
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,ps,ai,ae&theme=dark&perline=8"/>
-
-<br/><br/>
+</td>
+</tr>
+</table>
 
 </div>
 
-<!-- ═══════════════════ SYSTEM ARCHITECTURE ═══════════════════ -->
+<!-- ╔══════════════════════════════════════════════════════╗ -->
+<!--                     SYSTEM ARCHITECTURE                  -->
+<!-- ╚══════════════════════════════════════════════════════╝ -->
 
 <div align="center">
 
-### ◈ ENGINEERING ARCHITECTURE
+<br/>
+
+### ◈ &nbsp; SYSTEM ARCHITECTURE
 
 </div>
 
 ```mermaid
 flowchart TB
 
-    CORE["◈ SOFTWARE ENGINEERING"]
+    CORE(("◈<br/>DEVELOPER<br/>CORE"))
 
-    CORE --- A["⌘ DESKTOP"]
-    CORE --- B["◉ MOBILE"]
-    CORE --- C["◎ WEB"]
-    CORE --- D["◇ AI / ML"]
+    CORE --- DESKTOP["▣ DESKTOP"]
+    CORE --- MOBILE["▯ MOBILE"]
+    CORE --- WEB["◎ WEB"]
+    CORE --- AI["✳ INTELLIGENCE"]
 
-    A --- A1["C# · .NET"]
-    A --- A2["Electron"]
+    DESKTOP --- D["C#<br/>.NET · Electron"]
+    MOBILE --- M["Flutter<br/>Dart · React Native"]
+    WEB --- W["React · Next.js<br/>Tailwind · WordPress"]
+    AI --- I["Python<br/>PyTorch · TensorFlow"]
 
-    B --- B1["Flutter · Dart"]
-    B --- B2["React Native"]
+    D --- OUT["INTELLIGENT SOFTWARE"]
+    M --- OUT
+    W --- OUT
+    I --- OUT
 
-    C --- C1["React · Next.js"]
-    C --- C2["Tailwind · PHP"]
-
-    D --- D1["Python · PyTorch"]
-    D --- D2["TensorFlow"]
-
-    classDef core fill:#172554,stroke:#58A6FF,color:#FFFFFF,stroke-width:2px;
-    classDef desktop fill:#1E1B4B,stroke:#A78BFA,color:#FFFFFF;
-    classDef mobile fill:#082F49,stroke:#38BDF8,color:#FFFFFF;
-    classDef web fill:#172554,stroke:#60A5FA,color:#FFFFFF;
-    classDef ai fill:#052E16,stroke:#4ADE80,color:#FFFFFF;
+    classDef core fill:#172554,stroke:#58A6FF,color:#FFFFFF,stroke-width:3px;
+    classDef desktop fill:#1E1B4B,stroke:#A78BFA,color:#E0E7FF,stroke-width:2px;
+    classDef mobile fill:#082F49,stroke:#38BDF8,color:#E0F2FE,stroke-width:2px;
+    classDef web fill:#172554,stroke:#60A5FA,color:#DBEAFE,stroke-width:2px;
+    classDef ai fill:#052E16,stroke:#3FB950,color:#DCFCE7,stroke-width:2px;
     classDef sub fill:#161B22,stroke:#30363D,color:#C9D1D9;
+    classDef output fill:#0D1117,stroke:#58A6FF,color:#58A6FF,stroke-width:2px;
 
     class CORE core;
-    class A desktop;
-    class B mobile;
-    class C web;
-    class D ai;
-    class A1,A2,B1,B2,C1,C2,D1,D2 sub;
+    class DESKTOP desktop;
+    class MOBILE mobile;
+    class WEB web;
+    class AI ai;
+    class D,M,W,I sub;
+    class OUT output;
 ```
 
-<!-- ═══════════════════ LIVE ANALYTICS ═══════════════════ -->
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0D1117,50:8957E5,100:0D1117"/>
-
-### ◈ LIVE GITHUB TELEMETRY
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=MohammadSheikhi1992&bg_color=0D1117&color=8B949E&line=58A6FF&point=A78BFA&area=true&area_color=2563EB&hide_border=true&custom_title=ENGINEERING%20ACTIVITY&radius=10"/>
-
-<br/><br/>
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=MohammadSheikhi1992&show_icons=true&theme=github_dark&hide_border=false&border_color=30363D&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=A78BFA&ring_color=58A6FF&rank_icon=github&include_all_commits=true&custom_title=GitHub%20Overview"/>
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohammadSheikhi1992&layout=donut&theme=github_dark&hide_border=false&border_color=30363D&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=6"/>
-
-<br/><br/>
-
-<img width="90%" src="https://streak-stats.demolab.com?user=MohammadSheikhi1992&theme=github-dark-blue&hide_border=false&border=30363D&background=0D1117&stroke=30363D&ring=58A6FF&fire=A78BFA&currStreakLabel=58A6FF&currStreakNum=FFFFFF&sideNums=C9D1D9&sideLabels=8B949E&dates=8B949E"/>
-
-<br/><br/>
-
-</div>
-
-<!-- ═══════════════════ 3D CONTRIBUTION CITY ═══════════════════ -->
-
-<div align="center">
-
-### ◈ CONTRIBUTION CITY / 3D
-
-<img width="100%" src="https://github-profiles-insights.vercel.app/api/contrib-3d?username=MohammadSheikhi1992&style=alberto&animate=true" alt="Animated Isometric Contribution City"/>
-
-<br/>
-
-<sub>ISOMETRIC VISUALIZATION · LIVE CONTRIBUTION DATA</sub>
-
-<br/><br/>
-
-</div>
-
-<!-- ═══════════════════ REPOSITORY INTELLIGENCE ═══════════════════ -->
-
-<div align="center">
-
-### ◈ REPOSITORY INTELLIGENCE
-
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MohammadSheikhi1992&theme=github_dark"/>
-
-<br/><br/>
-
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MohammadSheikhi1992&theme=github_dark"/>
-
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MohammadSheikhi1992&theme=github_dark"/>
-
-<br/><br/>
-
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MohammadSheikhi1992&theme=github_dark"/>
-
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=MohammadSheikhi1992&theme=github_dark&utcOffset=3.5"/>
-
-</div>
-
-<!-- ═══════════════════ ANIMATED WORKSPACE ═══════════════════ -->
+<!-- ╔══════════════════════════════════════════════════════╗ -->
+<!--                       LIVE TELEMETRY                     -->
+<!-- ╚══════════════════════════════════════════════════════╝ -->
 
 <div align="center">
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0D1117,50:58A6FF,100:0D1117"/>
+### ◈ &nbsp; LIVE TELEMETRY
 
-### ◈ DIGITAL WORKSPACE
-
-<img width="100%" src="https://github.com/user-attachments/assets/eba80995-c43b-4282-9058-cda308b42e67" alt="Animated Pixel Art Developer Workspace"/>
+<sub>GITHUB ACTIVITY MONITOR</sub>
 
 <br/><br/>
 
-<img width="55" src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/High%20voltage/3D/high_voltage_3d.png"/>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MohammadSheikhi1992&theme=github_dark" alt="Contribution Activity"/>
 
-<img width="55" src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Rocket/3D/rocket_3d.png"/>
+<br/>
 
-<img width="55" src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Robot/3D/robot_3d.png"/>
+<table>
+<tr>
+<td width="50%" align="center">
 
-<img width="55" src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Laptop/3D/laptop_3d.png"/>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MohammadSheikhi1992&theme=github_dark" alt="GitHub Statistics"/>
 
-<img width="55" src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Satellite/3D/satellite_3d.png"/>
+</td>
+<td width="50%" align="center">
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=MohammadSheikhi1992&theme=github_dark&utcOffset=3.5" alt="Commit Activity by Hour"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MohammadSheikhi1992&theme=github_dark" alt="Repository Language Distribution"/>
+
+</td>
+<td width="50%" align="center">
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MohammadSheikhi1992&theme=github_dark" alt="Commit Language Distribution"/>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<img width="100%" src="https://streak-stats.demolab.com?user=MohammadSheikhi1992&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=A78BFA&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E&border_radius=8" alt="Contribution Streak"/>
+
+</div>
+
+<!-- ╔══════════════════════════════════════════════════════╗ -->
+<!--                       PIXEL ACTIVITY                     -->
+<!-- ╚══════════════════════════════════════════════════════╝ -->
+
+<div align="center">
+
+<br/>
+
+### ◈ &nbsp; CONTRIBUTION GRID
+
+<a href="https://github.com/MohammadSheikhi1992">
+
+<img width="100%" src="https://ghchart.rshah.org/58A6FF/MohammadSheikhi1992" alt="GitHub Contribution Grid"/>
+
+</a>
+
+<br/>
+
+<sub>PUBLIC CONTRIBUTIONS · DIGITAL ACTIVITY MAP</sub>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3500&pause=900&color=A78BFA&center=true&vCenter=true&width=750&lines=DESIGN.+ENGINEER.+INNOVATE.;Turning+Code+Into+Intelligence.;Building+Beyond+The+Ordinary." />
+<img width="70" src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Rocket/3D/rocket_3d.png" alt="Rocket"/>
+
+&nbsp;&nbsp;
+
+<img width="70" src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/High%20voltage/3D/high_voltage_3d.png" alt="Energy"/>
+
+&nbsp;&nbsp;
+
+<img width="70" src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Robot/3D/robot_3d.png" alt="Artificial Intelligence"/>
+
+&nbsp;&nbsp;
+
+<img width="70" src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Laptop/3D/laptop_3d.png" alt="Engineering"/>
+
+</div>
+
+<!-- ╔══════════════════════════════════════════════════════╗ -->
+<!--                     INTERACTIVE PROFILE                  -->
+<!-- ╚══════════════════════════════════════════════════════╝ -->
+
+<br/>
+
+<details>
+<summary><b>❯ &nbsp; Developer Manifest</b></summary>
+
+<br/>
+
+```json
+{
+  "identity": {
+    "name": "Mohammad Sheikhi",
+    "github": "MohammadSheikhi1992",
+    "role": "Senior Software Engineer",
+    "specialization": "Artificial Intelligence"
+  },
+  "engineering": {
+    "desktop": ["C#", ".NET", "Electron"],
+    "mobile": ["Flutter", "Dart", "React Native", "Kotlin"],
+    "web": ["React", "Next.js", "Tailwind CSS", "PHP", "WordPress"],
+    "ai": ["Python", "PyTorch", "TensorFlow", "AI/ML Models"],
+    "design": ["Figma", "Photoshop", "Illustrator", "After Effects"]
+  },
+  "website": "https://quqnoos.ir"
+}
+```
+
+</details>
+
+<details>
+<summary><b>❯ &nbsp; Terminal Session</b></summary>
+
+<br/>
+
+```bash
+~ ❯ whoami
+Mohammad Sheikhi
+
+~ ❯ ls ~/engineering/
+desktop/    mobile/    web/    artificial-intelligence/
+
+~ ❯ cat ~/mission.txt
+Build intelligent software.
+Design meaningful digital experiences.
+Engineer with precision.
+
+~ ❯ open https://quqnoos.ir
+```
+
+</details>
+
+<!-- ╔══════════════════════════════════════════════════════╗ -->
+<!--                         CONNECTION                       -->
+<!-- ╚══════════════════════════════════════════════════════╝ -->
+
+<div align="center">
+
+<br/>
+
+### ◈ &nbsp; ESTABLISH CONNECTION
+
+<img width="90" src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Satellite/3D/satellite_3d.png" alt="Connection"/>
 
 <br/><br/>
 
 <a href="https://quqnoos.ir">
-<img src="https://img.shields.io/badge/EXPLORE_MY_WORK-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<img src="https://img.shields.io/badge/EXPLORE_MY_WORK-2563EB?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF"/>
+</a>
+
+<a href="mailto:YOUR_EMAIL@gmail.com">
+<img src="https://img.shields.io/badge/GET_IN_TOUCH-161B22?style=for-the-badge&logo=gmail&logoColor=58A6FF"/>
 </a>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/MADE_WITH-CODE_%26_INTELLIGENCE-161B22?style=flat-square&logo=github&logoColor=58A6FF&labelColor=0D1117"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3500&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&height=35&lines=Think.+Design.+Engineer.+Innovate.;Turning+Ideas+Into+Intelligent+Systems." alt="Engineering Philosophy"/>
 
-<br/>
+```
+ ░░ ▒▒ ▓▓ ██ ▪ ▫ ▪ ▫ ▪ ██ ▓▓ ▒▒ ░░
+          CONNECTION ESTABLISHED
+```
 
-<sub>© Mohammad Sheikhi — Software Engineering & Artificial Intelligence</sub>
+<sub>MOHAMMAD SHEIKHI &nbsp; / &nbsp; SOFTWARE ENGINEERING & AI</sub>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=110&section=footer&color=0:0D1117,30:172554,65:312E81,100:0D1117"/>
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=8&color=0:0D1117,25:172554,50:58A6FF,75:8957E5,100:0D1117" alt="Footer"/>
 
 </div>
 
 <!--
-IMPLEMENTATION NOTES
+  SOURCE & COMPATIBILITY NOTES
 
-1. Replace the LinkedIn, Telegram, Instagram and email placeholders.
-2. No GitHub Actions workflow is required for the hosted 3D chart.
-3. GitHub does not permit custom CSS or JavaScript inside README files.
-   The 3D icons are rendered illustrations, not interactive 3D objects.
-4. The digital pixel header combines a personalized SVG banner
-   with an animated contribution grid.
-5. The animated cat is an external GIF, not a custom Octocat model.
-6. External image services may be cached, rate-limited or unavailable.
-   Live rendering has not been tested on your actual GitHub profile.
+  Pixel decoration:
+  Native Unicode blocks — no external dependencies.
 
-GRAPHIC SOURCES
-https://github.com/christianalberto/github-insights
-https://github.com/microsoft/fluentui-emoji
-https://github.com/hackwithdev/pixelartgifs
-https://github.com/vn7n24fzkq/github-profile-summary-cards
+  Header:
+  https://github.com/kyechan99/capsule-render
+
+  Technology icons:
+  https://github.com/tandpfun/skill-icons
+
+  3D illustrations:
+  https://github.com/microsoft/fluentui-emoji
+
+  Animated typography:
+  https://github.com/DenverCoder1/readme-typing-svg
+
+  Analytics:
+  https://github.com/vn7n24fzkq/github-profile-summary-cards
+  https://github.com/DenverCoder1/github-readme-streak-stats
+
+  The previous unverified workspace images and 3D chart URLs
+  were intentionally removed.
+
+  GitHub statistics use summary cards instead of depending
+  on the original github-readme-stats public deployment.
+
+  The 3D illustrations are static PNG assets.
+  The cat and typing effects are animated.
+  Actual floating 3D objects require separately hosted animated
+  SVG or GIF assets, because GitHub sanitizes inline CSS and JS.
+
+  Remote assets have not been individually live-tested on your
+  GitHub profile, so third-party availability cannot be guaranteed.
 -->

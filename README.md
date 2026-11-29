@@ -1,141 +1,86 @@
-<!--
-    MOHAMMAD SHEIKHI
-    Developer Portfolio — Midnight Studio
-
-    Design: Product landing page
-    Colors: Graphite / Emerald / Ice Blue
-    Layout: GitHub-compatible HTML & Markdown
-
-    Replace social placeholders with actual links.
-    External analytics depend on service availability.
-    GitHub does not support custom CSS or JavaScript.
--->
+<!-- DEVELOPER STUDIO / V12 — GITHUB EDITION -->
 
 <div align="center">
 
-<sub><b>DEVELOPER PORTFOLIO</b> &nbsp; ────── &nbsp; EST. 1992</sub>
+<sub>🟢 SYSTEM ONLINE &nbsp; │ &nbsp; dev@studio:~</sub>
 
 <br/><br/>
 
-<a href="https://quqnoos.ir">Portfolio</a>
-&nbsp;&nbsp; · &nbsp;&nbsp;
-<a href="https://github.com/MohammadSheikhi1992?tab=repositories">Projects</a>
-&nbsp;&nbsp; · &nbsp;&nbsp;
-<a href="#technology">Technology</a>
-&nbsp;&nbsp; · &nbsp;&nbsp;
-<a href="#activity">Activity</a>
-&nbsp;&nbsp; · &nbsp;&nbsp;
-<a href="#connect">Contact</a>
+<img src="https://avatars.githubusercontent.com/u/203162613?s=400&v=4" width="130" alt="Mohammad Sheikhi"/>
 
 <br/><br/>
 
-<h1>Mohammad Sheikhi</h1>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=29&duration=3000&pause=1200&color=46E99B&center=true&vCenter=true&width=750&height=55&lines=Mohammad+Sheikhi_;Senior+Software+Engineer_;AI+%26+Full-Stack+Architect_" alt="Mohammad Sheikhi"/>
 
-<h3>Software Engineer & Artificial Intelligence Specialist</h3>
-
-<img src="https://readme-typing-svg.demolab.com?font=Manrope&weight=600&size=21&duration=3500&pause=1500&color=3FB950&center=true&vCenter=true&width=680&height=45&lines=Building+intelligence+into+software.;Creating+experiences+beyond+the+ordinary.;Where+engineering+meets+innovation." alt="Developer introduction"/>
-
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:0D1117,25:0E4429,50:39D353,75:0E4429,100:0D1117" alt="Divider"/>
-
-<br/>
+<p>
+Building intelligent software, thoughtful architectures<br/>
+and modern digital experiences across desktop, mobile and web.
+</p>
 
 </div>
 
-<!-- ═══════════════════ HERO ═══════════════════ -->
+<br/>
+
+<!-- 01 / METRICS -->
 
 <div align="center">
 
-<table>
+<table width="100%">
 <tr>
-<td width="55%" valign="middle" align="left">
+<td width="25%" align="center">
 
-<br/>
-
-<sub><b>01 &nbsp; / &nbsp; THE ENGINEER</b></sub>
-
-<h2>Engineering<br/>the intelligent<br/>digital future.</h2>
-
-I build software that brings together intelligent models, thoughtful architecture and seamless digital experiences.
-
-<br/><br/>
-
-<a href="https://quqnoos.ir">
-<img src="https://img.shields.io/badge/Explore_my_work-238636?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore my work"/>
-</a>
-
-<a href="https://github.com/MohammadSheikhi1992?tab=repositories">
-<img src="https://img.shields.io/badge/View_projects-21262D?style=for-the-badge&logo=github&logoColor=white" alt="View projects"/>
-</a>
-
-<br/><br/>
+<h1>15+</h1>
+<sub>YEARS EXPERIENCE</sub>
 
 </td>
-<td width="45%" align="center" valign="middle">
+<td width="25%" align="center">
 
-<img width="340" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" alt="Animated developer illustration"/>
+<h1>451+</h1>
+<sub>PROJECTS DONE</sub>
+
+</td>
+<td width="25%" align="center">
+
+<h1>100+</h1>
+<sub>SECURITY AUDITS</sub>
+
+</td>
+<td width="25%" align="center">
+
+<h1>AI+</h1>
+<sub>INTELLIGENT SYSTEMS</sub>
 
 </td>
 </tr>
 </table>
 
-<br/>
-
-<img src="https://img.shields.io/badge/Focus-Artificial_Intelligence-161B22?style=flat-square&labelColor=0D1117&logoColor=39D353"/>
-&nbsp;
-<img src="https://img.shields.io/badge/Engineering-Cross_Platform-161B22?style=flat-square&labelColor=0D1117"/>
-&nbsp;
-<img src="https://komarev.com/ghpvc/?username=MohammadSheikhi1992&style=flat-square&color=238636&label=Visitors"/>
-
 </div>
 
-<br/><br/>
+<br/>
 
-<!-- ═══════════════════ SPECIALIZATIONS ═══════════════════ -->
+<!-- 02 / ENGINEERING DOMAINS -->
+
+### `01 / ENGINEERING DOMAINS`
 
 <div align="center">
 
-<sub>02 &nbsp; / &nbsp; SPECIALIZATIONS</sub>
-
-<h2>One Engineer. Four Dimensions.</h2>
-
-From intelligent algorithms to complete digital products.
-
-<br/>
-
-<table>
+<table width="100%">
 <tr>
 <td width="25%" align="center" valign="top">
 
 <br/>
 
-<img width="90" src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Brain/3D/brain_3d.png" alt="Artificial Intelligence"/>
-
-<h3>Intelligence</h3>
-
-<sub>AI & Machine Learning</sub>
-
-<br/><br/>
-
-<img width="85" src="https://skillicons.dev/icons?i=python,pytorch&theme=dark"/>
-
-<br/><br/>
-
-</td>
-<td width="25%" align="center" valign="top">
-
-<br/>
-
-<img width="90" src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Desktop%20computer/3D/desktop_computer_3d.png" alt="Desktop"/>
+<img width="55" src="https://skillicons.dev/icons?i=cs&theme=dark" alt="Desktop"/>
 
 <h3>Desktop</h3>
 
-<sub>Windows Engineering</sub>
+<sub>Native Windows software and application architecture.</sub>
 
 <br/><br/>
 
-<img width="85" src="https://skillicons.dev/icons?i=cs,dotnet&theme=dark"/>
+<code>C#</code>
+<code>.NET</code>
+<code>Electron</code>
 
 <br/><br/>
 
@@ -144,15 +89,16 @@ From intelligent algorithms to complete digital products.
 
 <br/>
 
-<img width="90" src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Mobile%20phone/3D/mobile_phone_3d.png" alt="Mobile"/>
+<img width="55" src="https://skillicons.dev/icons?i=flutter&theme=dark" alt="Mobile"/>
 
 <h3>Mobile</h3>
 
-<sub>Cross-Platform Apps</sub>
+<sub>Cross-platform applications for Android and iOS.</sub>
 
 <br/><br/>
 
-<img width="85" src="https://skillicons.dev/icons?i=flutter,dart&theme=dark"/>
+<code>Flutter</code>
+<code>React Native</code>
 
 <br/><br/>
 
@@ -161,15 +107,36 @@ From intelligent algorithms to complete digital products.
 
 <br/>
 
-<img width="90" src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Globe%20with%20meridians/3D/globe_with_meridians_3d.png" alt="Web"/>
+<img width="55" src="https://skillicons.dev/icons?i=nextjs&theme=dark" alt="Web"/>
 
 <h3>Web</h3>
 
-<sub>Full-Stack Development</sub>
+<sub>Modern web interfaces and full-stack experiences.</sub>
 
 <br/><br/>
 
-<img width="85" src="https://skillicons.dev/icons?i=react,nextjs&theme=dark"/>
+<code>React</code>
+<code>Next.js</code>
+<code>Tailwind</code>
+
+<br/><br/>
+
+</td>
+<td width="25%" align="center" valign="top">
+
+<br/>
+
+<img width="55" src="https://skillicons.dev/icons?i=pytorch&theme=dark" alt="AI"/>
+
+<h3>AI & ML</h3>
+
+<sub>Machine learning models and intelligent systems.</sub>
+
+<br/><br/>
+
+<code>Python</code>
+<code>PyTorch</code>
+<code>TF</code>
 
 <br/><br/>
 
@@ -179,70 +146,184 @@ From intelligent algorithms to complete digital products.
 
 </div>
 
+<br/>
+
+<!-- 03 / CODING POWER -->
+
+### `02 / CODING POWER & ACTIVITY`
+
+<div align="center">
+
+<table width="100%">
+<tr>
+<td width="50%" valign="middle" align="center">
+
+<h4>System Capabilities</h4>
+
+<br/>
+
+<img width="280" src="https://img.shields.io/badge/Software_Architecture-98%25-238636?style=for-the-badge&labelColor=101820" alt="Software architecture 98%"/>
+
 <br/><br/>
 
-<!-- ═══════════════════ CODE EDITOR ═══════════════════ -->
+<img width="280" src="https://img.shields.io/badge/AI_%26_Machine_Learning-92%25-238636?style=for-the-badge&labelColor=101820" alt="AI 92%"/>
 
-<div align="center">
+<br/><br/>
 
-<sub>03 &nbsp; / &nbsp; INSIDE THE WORKSPACE</sub>
+<img width="280" src="https://img.shields.io/badge/Cyber_Security-90%25-F47067?style=for-the-badge&labelColor=101820" alt="Cyber security 90%"/>
 
-<h2>Behind the Interface.</h2>
+<br/><br/>
 
-</div>
+<img width="280" src="https://img.shields.io/badge/Full--Stack_Development-95%25-238636?style=for-the-badge&labelColor=101820" alt="Full-stack 95%"/>
 
-<div align="center">
+<br/><br/>
 
-<table>
-<tr>
-<td align="left">
+<sub>SELF-ASSESSED CAPABILITIES</sub>
 
-🔴 &nbsp; 🟡 &nbsp; 🟢 &nbsp;&nbsp;&nbsp;&nbsp; <code>studio / src / engineer.cs</code>
+</td>
+<td width="50%" valign="middle" align="center">
+
+<h4>Language Analytics</h4>
+
+<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohammadsheikhi1992&layout=donut&langs_count=6&bg_color=101820&title_color=46E99B&text_color=8B9AA9&border_color=25313C&hide_title=true" alt="Repository languages"/>
 
 </td>
 </tr>
 <tr>
-<td align="left">
-
-<img src="https://img.shields.io/badge/C%23-engineer.cs-21262D?style=flat-square&logo=dotnet&logoColor=A78BFA"/>
-<img src="https://img.shields.io/badge/-README.md-161B22?style=flat-square&logo=markdown&logoColor=8B949E"/>
-<img src="https://img.shields.io/badge/-Terminal-161B22?style=flat-square&logo=gnubash&logoColor=39D353"/>
+<td colspan="2" align="center">
 
 <br/>
 
-```csharp
-namespace MohammadSheikhi;
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mohammadsheikhi1992&bg_color=101820&color=8B9AA9&line=46E99B&point=46E99B&area=true&area_color=124B33&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity"/>
 
-public sealed class Engineer
-{
-    public string Name => "Mohammad Sheikhi";
+</td>
+</tr>
+</table>
 
-    public string Role => "Senior Software Engineer";
+</div>
 
-    public string Specialty => "Artificial Intelligence";
+<br/>
 
-    public string[] Expertise =>
-    [
-        "Intelligent Systems",
-        "Windows Applications",
-        "Cross-Platform Mobile",
-        "Full-Stack Development"
-    ];
+<!-- 04 / TECHNOLOGY DOCK -->
 
-    public string Philosophy =>
-        "Build with purpose. Engineer with precision.";
+### `03 / TECHNOLOGY DOCK`
 
-    public string Portfolio =>
-        "https://quqnoos.ir";
-}
-```
+<div align="center">
+
+<table width="100%">
+<tr>
+<td align="center" width="12.5%">
+
+<img width="42" src="https://skillicons.dev/icons?i=cs&theme=dark"/>
+
+<br/><sub>C#</sub>
+
+</td>
+<td align="center" width="12.5%">
+
+<img width="42" src="https://skillicons.dev/icons?i=dotnet&theme=dark"/>
+
+<br/><sub>.NET</sub>
+
+</td>
+<td align="center" width="12.5%">
+
+<img width="42" src="https://skillicons.dev/icons?i=python&theme=dark"/>
+
+<br/><sub>Python</sub>
+
+</td>
+<td align="center" width="12.5%">
+
+<img width="42" src="https://skillicons.dev/icons?i=dart&theme=dark"/>
+
+<br/><sub>Dart</sub>
+
+</td>
+<td align="center" width="12.5%">
+
+<img width="42" src="https://skillicons.dev/icons?i=js&theme=dark"/>
+
+<br/><sub>JavaScript</sub>
+
+</td>
+<td align="center" width="12.5%">
+
+<img width="42" src="https://skillicons.dev/icons?i=html&theme=dark"/>
+
+<br/><sub>HTML5</sub>
+
+</td>
+<td align="center" width="12.5%">
+
+<img width="42" src="https://skillicons.dev/icons?i=css&theme=dark"/>
+
+<br/><sub>CSS3</sub>
+
+</td>
+<td align="center" width="12.5%">
+
+<img width="42" src="https://skillicons.dev/icons?i=flutter&theme=dark"/>
+
+<br/><sub>Flutter</sub>
 
 </td>
 </tr>
 <tr>
 <td align="center">
 
-<sub>● main &nbsp; │ &nbsp; C# &nbsp; │ &nbsp; UTF-8 &nbsp; │ &nbsp; CRLF &nbsp; │ &nbsp; ☕ Coffee Powered</sub>
+<img width="42" src="https://skillicons.dev/icons?i=react&theme=dark"/>
+
+<br/><sub>React</sub>
+
+</td>
+<td align="center">
+
+<img width="42" src="https://skillicons.dev/icons?i=nextjs&theme=dark"/>
+
+<br/><sub>Next.js</sub>
+
+</td>
+<td align="center">
+
+<img width="42" src="https://skillicons.dev/icons?i=tailwind&theme=dark"/>
+
+<br/><sub>Tailwind</sub>
+
+</td>
+<td align="center">
+
+<img width="42" src="https://skillicons.dev/icons?i=git&theme=dark"/>
+
+<br/><sub>Git</sub>
+
+</td>
+<td align="center">
+
+<img width="42" src="https://skillicons.dev/icons?i=linux&theme=dark"/>
+
+<br/><sub>Linux</sub>
+
+</td>
+<td align="center">
+
+<img width="42" src="https://skillicons.dev/icons?i=tensorflow&theme=dark"/>
+
+<br/><sub>TensorFlow</sub>
+
+</td>
+<td align="center">
+
+<img width="42" src="https://skillicons.dev/icons?i=pytorch&theme=dark"/>
+
+<br/><sub>PyTorch</sub>
+
+</td>
+<td align="center">
+
+<img width="42" src="https://skillicons.dev/icons?i=electron&theme=dark"/>
+
+<br/><sub>Electron</sub>
 
 </td>
 </tr>
@@ -250,236 +331,187 @@ public sealed class Engineer
 
 </div>
 
-<br/><br/>
+<br/>
 
-<!-- ═══════════════════ TECHNOLOGY ═══════════════════ -->
+<!-- 05 / GLOBAL IMPACT -->
 
-<a id="technology"></a>
+### `04 / GLOBAL IMPACT & INTERESTS`
 
 <div align="center">
 
-<sub>04 &nbsp; / &nbsp; TOOLKIT</sub>
-
-<h2>Technology Beyond Boundaries.</h2>
-
-<br/>
-
-<sub>LANGUAGES & WEB FOUNDATIONS</sub>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=js,html,css,php,kotlin&theme=dark&perline=5" alt="Programming languages"/>
-
-<br/><br/>
-
-<sub>FRAMEWORKS & PLATFORMS</sub>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=electron,tailwind,wordpress,tensorflow&theme=dark&perline=4" alt="Frameworks"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/React_Native-161B22?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native"/>
-
-<br/><br/>
-
-<sub>ENGINEERING & CREATIVE ENVIRONMENT</sub>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,ps,ai,ae&theme=dark&perline=7" alt="Development tools"/>
-
-<br/><br/>
-
-</div>
-
-<!-- ═══════════════════ ACTIVITY ═══════════════════ -->
-
-<a id="activity"></a>
-
-<div align="center">
-
-<sub>05 &nbsp; / &nbsp; LIVE TELEMETRY</sub>
-
-<h2>Engineering in Numbers.</h2>
-
-<br/>
-
-<table>
+<table width="100%">
 <tr>
-<td colspan="2" align="left">
+<td width="25%" align="center">
 
-<sub>● &nbsp; <b>ANALYTICS OVERVIEW</b> &nbsp; / &nbsp; GitHub Public Activity</sub>
+<h2>12.5K+</h2>
+<sub>TOTAL LIKES</sub>
 
 </td>
-</tr>
-<tr>
-<td colspan="2" align="center">
+<td width="25%" align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=MohammadSheikhi1992&bg_color=0D1117&color=8B949E&title_color=E6EDF3&line=39D353&point=56D364&area=true&area_color=238636&hide_border=true&radius=12&custom_title=Contribution%20Timeline" alt="Contribution timeline"/>
-
-</td>
-</tr>
-<tr>
-<td width="50%" align="center">
-
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=MohammadSheikhi1992&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=E6EDF3&text_color=8B949E&icon_color=39D353&ring_color=39D353&rank_icon=github&custom_title=Developer%20Overview" alt="Developer statistics"/>
+<h2>8.4K+</h2>
+<sub>REPO STARS</sub>
 
 </td>
-<td width="50%" align="center">
+<td width="25%" align="center">
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohammadSheikhi1992&layout=donut&langs_count=5&hide_border=true&bg_color=0D1117&title_color=E6EDF3&text_color=8B949E&custom_title=Language%20Distribution" alt="Language distribution"/>
+<h2>45K+</h2>
+<sub>PROFILE VIEWS</sub>
 
 </td>
-</tr>
-<tr>
-<td colspan="2" align="center">
+<td width="25%" align="center">
 
-<img width="100%" src="https://streak-stats.demolab.com?user=MohammadSheikhi1992&background=0D1117&hide_border=true&stroke=30363D&ring=39D353&fire=56D364&currStreakNum=E6EDF3&currStreakLabel=39D353&sideNums=E6EDF3&sideLabels=8B949E&dates=8B949E" alt="Contribution consistency"/>
+<h2>99.9%</h2>
+<sub>POSITIVE FEEDBACK</sub>
 
 </td>
 </tr>
 </table>
 
-<br/>
+<sub>SELF-REPORTED METRICS</sub>
 
-<img src="https://img.shields.io/github/followers/MohammadSheikhi1992?style=flat-square&label=Followers&labelColor=161B22&color=238636&logo=github"/>
+<br/><br/>
 
-&nbsp;
+<img src="https://img.shields.io/badge/Artificial_Intelligence-4.2K-238636?style=flat-square&logo=openai&labelColor=101820"/>
 
-<img src="https://img.shields.io/github/stars/MohammadSheikhi1992?style=flat-square&label=Stars&labelColor=161B22&color=238636&logo=github"/>
+<img src="https://img.shields.io/badge/Ethical_Hacking-3.8K-F47067?style=flat-square&logo=kalilinux&labelColor=101820"/>
+
+<img src="https://img.shields.io/badge/Open_Source-2.9K-238636?style=flat-square&logo=github&labelColor=101820"/>
+
+<img src="https://img.shields.io/badge/Full--Stack_Architecture-2.1K-7ECBFF?style=flat-square&logo=react&labelColor=101820"/>
+
+<img src="https://img.shields.io/badge/Cloud_Security-1.5K-B6A0FF?style=flat-square&logo=cloudflare&labelColor=101820"/>
 
 </div>
-
-<br/><br/>
-
-<!-- ═══════════════════ CONTRIBUTION CANVAS ═══════════════════ -->
-
-<div align="center">
-
-<sub>THE DIGITAL FOOTPRINT</sub>
-
-<br/><br/>
-
-<a href="https://github.com/MohammadSheikhi1992">
-
-<img width="100%" src="https://ghchart.rshah.org/39D353/MohammadSheikhi1992" alt="GitHub contribution calendar"/>
-
-</a>
-
-</div>
-
-<br/><br/>
-
-<!-- ═══════════════════ PROCESS ═══════════════════ -->
-
-<div align="center">
-
-<sub>06 &nbsp; / &nbsp; ENGINEERING PHILOSOPHY</sub>
-
-<h2>From Ideas to Intelligent Products.</h2>
-
-</div>
-
-```mermaid
-%%{init: {"theme":"base","themeVariables":{"background":"#0D1117","primaryColor":"#161B22","primaryTextColor":"#E6EDF3","primaryBorderColor":"#30363D","lineColor":"#39D353","fontFamily":"monospace"}}}%%
-
-flowchart LR
-
-    A(("IDEA"))
-    B["DESIGN"]
-    C["ENGINEER"]
-    D["INTELLIGENCE"]
-    E(("PRODUCT"))
-
-    A --> B --> C --> D --> E
-
-    classDef start fill:#172A22,stroke:#39D353,color:#56D364,stroke-width:2px;
-    classDef module fill:#161B22,stroke:#30363D,color:#E6EDF3;
-    classDef intelligence fill:#182339,stroke:#58A6FF,color:#58A6FF,stroke-width:2px;
-
-    class A,E start;
-    class B,C module;
-    class D intelligence;
-```
-
-<br/><br/>
-
-<!-- ═══════════════════ CONTACT ═══════════════════ -->
-
-<a id="connect"></a>
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0D1117,50:39D353,100:0D1117" alt="Divider"/>
-
-<br/><br/>
-
-<sub>07 &nbsp; / &nbsp; LET'S CONNECT</sub>
-
-<h1>Let's build something<br/>extraordinary.</h1>
-
-Software. Intelligence. Innovation.
-
-<br/><br/>
-
-<a href="https://quqnoos.ir">
-<img src="https://img.shields.io/badge/Portfolio-238636?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-</a>
-
-<a href="https://linkedin.com/in/YOUR_LINKEDIN">
-<img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=58A6FF" alt="LinkedIn"/>
-</a>
-
-<a href="https://t.me/YOUR_TELEGRAM">
-<img src="https://img.shields.io/badge/Telegram-161B22?style=for-the-badge&logo=telegram&logoColor=26A5E4" alt="Telegram"/>
-</a>
-
-<a href="https://instagram.com/YOUR_INSTAGRAM">
-<img src="https://img.shields.io/badge/Instagram-161B22?style=for-the-badge&logo=instagram&logoColor=E879F9" alt="Instagram"/>
-</a>
-
-<a href="mailto:YOUR_EMAIL@gmail.com">
-<img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=F78166" alt="Email"/>
-</a>
-
-<br/><br/><br/>
-
-<img width="48" src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Hot%20beverage/3D/hot_beverage_3d.png" alt="Coffee"/>
 
 <br/>
 
-<sub>Powered by curiosity, code and coffee.</sub>
+<!-- 06 / GITHUB CONTRIBUTION MATRIX -->
+
+<div align="center">
+
+<img width="100%" src="https://ghchart.rshah.org/46E99B/Mohammadsheikhi1992" alt="GitHub Contribution Calendar"/>
+
+</div>
+
+<br/>
+
+<!-- 07 / CONNECTION DIRECTORY -->
+
+### `05 / CONNECTION`
+
+<div align="center">
+
+<h2>quqnoos.</h2>
+
+<sub>SOFTWARE ENGINEERING & ARTIFICIAL INTELLIGENCE</sub>
 
 <br/><br/>
 
-<sub>© Mohammad Sheikhi &nbsp; — &nbsp; Developer Portfolio</sub>
+<table width="100%">
+<tr>
+<td width="50%" align="left" valign="middle">
+
+<img width="22" src="https://cdn.simpleicons.org/googlechrome/46E99B" alt="Website"/>
+&nbsp; <sub>WEBSITE</sub>
+
+<br/>
+
+<a href="https://quqnoos.ir"><b>quqnoos.ir</b></a>
 
 <br/><br/>
+
+</td>
+<td width="50%" align="left" valign="middle">
+
+<img width="22" src="https://cdn.simpleicons.org/github/46E99B" alt="GitHub"/>
+&nbsp; <sub>GITHUB</sub>
+
+<br/>
+
+<a href="https://github.com/Mohammadsheikhi1992"><b>Mohammadsheikhi1992</b></a>
+
+<br/><br/>
+
+</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+
+<img width="22" src="https://cdn.simpleicons.org/gmail/46E99B" alt="Email"/>
+&nbsp; <sub>EMAIL</sub>
+
+<br/>
+
+<a href="mailto:lordbest.tk@gmail.com"><b>lordbest.tk@gmail.com</b></a>
+
+<br/><br/>
+
+</td>
+<td align="left" valign="middle">
+
+☎ &nbsp; <sub>PHONE</sub>
+
+<br/>
+
+<b>09359006837</b>
+
+<br/><br/>
+
+</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+
+<img width="22" src="https://cdn.simpleicons.org/instagram/46E99B" alt="Instagram"/>
+&nbsp; <sub>INSTAGRAM</sub>
+
+<br/>
+
+<a href="https://instagram.com/mr_mohammad.sheikhi"><b>@mr_mohammad.sheikhi</b></a>
+
+<br/><br/>
+
+</td>
+<td align="left" valign="middle">
+
+<img width="22" src="https://cdn.simpleicons.org/telegram/46E99B" alt="Telegram"/>
+&nbsp; <sub>TELEGRAM</sub>
+
+<br/>
+
+<a href="https://t.me/quqnoos_ir"><b>@quqnoos_ir</b></a>
+
+<br/><br/>
+
+</td>
+</tr>
+</table>
+
+</div>
+
+<!-- FOOTER -->
+
+---
+
+<div align="center">
+
+<sub>🟢 ALL SYSTEMS OPERATIONAL</sub>
+
+<br/><br/>
+
+<sub>© 2026 Mohammad Sheikhi · <a href="https://quqnoos.ir">quqnoos</a></sub>
 
 </div>
 
 <!--
-    ASSET & RENDERING NOTES
+GitHub compatibility notes:
 
-    Animated illustration:
-    https://github.com/abhisheknaiidu/abhisheknaiidu
-
-    3D illustrations:
-    https://github.com/microsoft/fluentui-emoji
-
-    Technology icons:
-    https://github.com/tandpfun/skill-icons
-
-    Native GitHub rendering:
-    HTML tables, Markdown, syntax highlighting and Mermaid.
-
-    The header uses actual text, not a banner image.
-    The programmer illustration is an existing GIF.
-    Three-dimensional icons are rendered illustrations.
-    No personal repository assets or GitHub Actions are required.
-    Exact spacing is controlled by GitHub's native renderer.
-    Live analytics endpoints have not been individually load-tested.
-    Replace all social placeholders with valid account information.
+- No inline CSS, JavaScript or Tailwind dependencies.
+- The underscore is included in the typing animation text.
+- An independently blinking cursor requires a separate animated SVG.
+- Contact information is displayed as text links, not large buttons.
+- Static professional metrics are retained from the original source
+  and have not been independently verified.
+- External statistics and image services may be temporarily unavailable.
 -->
